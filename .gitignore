@@ -1,0 +1,14 @@
+# Datos y salidas
+*.txt
+*.csv
+*.json
+*.pkl
+datasets/
+
+# Excepciones (descomentá si necesitás subirlo)
+# !requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
